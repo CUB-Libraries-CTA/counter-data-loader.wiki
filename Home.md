@@ -1,4 +1,4 @@
-The COUNTER Data Loader runs in an AWS EC2 instance with a mounted volume containing database data along with input spreadsheets are stored.  
+The COUNTER Data Loader runs in an AWS EC2 instance with a mounted volume where the database data along with input spreadsheets are stored.  
 
 The COUNTER Data Loader EC2 instance can be paused when not in use and restarted when needed.  Therefore these setup instructions are only needed when a completely new EC2 instance is created for use by the Counter Data Loader.  All other times, the Data Loader EC2 instance will only need to be paused and restarted.
 
